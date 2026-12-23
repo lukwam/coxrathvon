@@ -1,6 +1,6 @@
 module "project" {
   source          = "altissimo-hq/project/google"
-  version         = "1.0.13"
+  version         = "2.0.2"
   billing_account = "01CA85-FC3FC5-42D114"
   folder_id       = "175461412505"
   gcloud_command  = "gcloud"
@@ -74,6 +74,7 @@ module "project" {
     "secretmanager.googleapis.com",
     "storage-api.googleapis.com",
     "storage-component.googleapis.com",
+    "telemetry.googleapis.com",
     "vision.googleapis.com",
   ]
 }
