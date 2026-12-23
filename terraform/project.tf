@@ -74,6 +74,7 @@ module "project" {
     "secretmanager.googleapis.com",
     "storage-api.googleapis.com",
     "storage-component.googleapis.com",
+    "telemetry.googleapis.com",
     "vision.googleapis.com",
   ]
 }
